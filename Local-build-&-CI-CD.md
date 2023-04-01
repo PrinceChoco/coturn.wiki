@@ -11,7 +11,6 @@ This is done with Microfost Visual Studio Community 2022.
 ```
 set RUNVCPKG_VCPKG_ROOT=[Your_vcpkg_chekout_dir]
 set VCPKG_ROOT=[Your_vcpkg_chekout_dir]
-set RUNVCPKG_VCPKG_ROOT_OUT=[Your_vcpkg_chekout_dir]
 ```
 
 Possible issue : "The argument '& {& 'D:\Projets\vcpkg\scripts\bootstrap.ps1' }' is not recognized as the name of a script file. Check the spelling of the name, or if a path was included, verify that the path is correct and try again."
